@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://princearora020-byte.github.io/apps-legal/sitemap.xml
